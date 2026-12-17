@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Booking - Wanderlust</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a class="logo" href="indexx.html">Wander<span>lust.</span></a>
+<nav>
+<a href="indexx.html">Home</a><a href="about.html">About</a>
+<a href="destinations.html">Destinations</a><a href="packages.html">Packages</a>
+<a href="booking.html">Booking</a><a href="experiences.html">Experiences</a>
+<a href="gallery.html">Gallery</a><a href="blog.html">Blog</a>
+<a href="contact.html">Contact</a><a href="faq.html">FAQ</a>
+</nav>
+</header>
+
+<section class="page-banner"><div><h1>Book Your Trip</h1><p>Start your unforgettable journey today.</p></div></section>
+
+<section class="section">
+<div class="container">
+<div class="heading"><h2>Travel Reservation</h2><p>Fill in your travel information.</p></div>
+
+<form class="form-box" action="mailto:hello@wanderlust.com" method="post" enctype="text/plain">
+<div class="form-grid">
+<div><label>Full Name</label><input type="text" name="Name" placeholder="Your name" required></div>
+<div><label>Email</label><input type="email" name="Email" placeholder="Your email" required></div>
+<div><label>Phone</label><input type="tel" name="Phone" placeholder="Phone number" required></div>
+<div><label>Destination</label>
+<select name="Destination" required>
+<option value="">Select destination</option>
+<option>Bali</option><option>Paris</option><option>Switzerland</option><option>Maldives</option><option>Japan</option><option>Himalayas</option>
+</select></div>
+<div><label>Travel Date</label><input type="date" name="Date" required></div>
+<div><label>Travelers</label><input type="number" name="Travelers" min="1" required></div>
+<div class="full"><label>Additional Message</label><textarea name="Message" placeholder="Your travel requirements"></textarea></div>
+<div class="full"><button class="btn" type="submit">Submit Booking</button></div>
+</div>
+</form>
+</div>
+</section>
+<footer><div class="copyright">© 2026 Wanderlust. All Rights Reserved.</div></footer>
+</body>
+</html>
